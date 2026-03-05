@@ -75,3 +75,4 @@ Main libraries include:
 - `mediapipe`  
 - `pandas`, `numpy`, etc.
 
+# eye-strain-emotion-detection
